@@ -1,0 +1,9 @@
+# Never commit the large audio archives — they are hosted on Cloudflare R2.
+# GitHub rejects files over 100 MB, and these are several GB each.
+mp3/
+*.zip
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
