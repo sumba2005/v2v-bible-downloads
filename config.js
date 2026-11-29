@@ -26,4 +26,11 @@ const DOWNLOADS = [
     sizeBytes: 4824331808,
     lang: "ko",
   },
+  {
+    file: "KJV_verses_tb.zip",
+    title: "King James Version",
+    subtitle: "English · verse-by-verse audio (KJV)",
+    sizeBytes: 5521141778,
+    lang: "en",
+  },
 ];

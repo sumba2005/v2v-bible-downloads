@@ -20,9 +20,10 @@ render.yaml    Render blueprint (no build step)
 ## 1. Host the files on Cloudflare R2
 
 1. In the Cloudflare dashboard: **R2 → Create bucket** (e.g. `v2v-bible`).
-2. Upload both archives to the bucket:
+2. Upload the archives to the bucket:
    - `BSB_verses_ck.zip`
    - `KRV_verses_jk.zip`
+   - `KJV_verses_tb.zip`
 
    For multi-GB uploads use rclone or the Wrangler CLI rather than the browser:
    ```bash
